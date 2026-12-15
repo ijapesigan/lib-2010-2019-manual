@@ -1,7 +1,7 @@
 lib-2010-2019-manual
 ================
 Ivan Jacob Agaloos Pesigan
-2026-12-13 04:35:04
+2026-12-15 20:07:21
 
 <!-- README.md is generated from .setup/readme/README.Rmd. Please edit that file -->
 
@@ -16,6 +16,14 @@ Ivan Jacob Agaloos Pesigan
 
 <div id="refs" class="references csl-bib-body hanging-indent"
 data-entry-spacing="0" data-line-spacing="2">
+
+<div id="ref-Asparouhov-Muthen-2019b" class="csl-entry">
+
+Asparouhov, T., & Muthén, B. (2019). *Bayes parallel computation:
+Choosing the number of processors* \[Technical report\]. Muthén &
+Muthén.
+
+</div>
 
 <div id="ref-ADID-2010" class="csl-entry">
 
@@ -41,6 +49,22 @@ distribution-free (ADF) covariance matrix of standardized regression
 coefficients: Theoretical extensions and finite sample behavior*
 \[Technical report\]. University of Minnesota-Twin Cities.
 <http://users.cla.umn.edu/~nwaller/downloads/techreports/TR052913.pdf>
+
+</div>
+
+<div id="ref-MacKinnon-2016" class="csl-entry">
+
+MacKinnon, D. P. (2016). *Applying mediation analysis to understand how
+interventions work*. Presentation, Office of Disease Prevention Mind the
+Gap Seminar Series.
+
+</div>
+
+<div id="ref-McFarlandHorne-Li-2012" class="csl-entry">
+
+McFarland-Horne, F., & Li, R. (2012). *Harmonization strategies for
+behavioral, social science, and genetic research: Workshop summary*
+\[Technical report\]. National Institute on Aging.
 
 </div>
 
